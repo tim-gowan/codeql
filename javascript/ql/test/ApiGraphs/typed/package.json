@@ -2,6 +2,6 @@
     "name": "typed",
     "dependencies": {
         "mongodb": "*",
-        "mongoose": "*"
+        "mongoose": "9.13.1"
     }
 }
